@@ -2,3 +2,6 @@ ipykernel
 matplotlib
 numpy
 torch
+pandas
+seaborn
+scikit-learn
